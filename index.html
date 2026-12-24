@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080b16">
+  <title>SATSET138 — Portal Informasi dan Akses</title>
+  <meta name="description" content="Jelajahi portal SATSET138 dengan tampilan modern, navigasi praktis, dan pengalaman mobile yang responsif. Kenali fitur serta panduan akses dalam satu halaman.">
+  <link rel="canonical" href="https://abusedetect.com/">
+  <link rel="amphtml" href="https://abusedetect.com/portal/" />
+  <link rel="icon" type="image/x-icon" href="https://abusedetect.com/images/favicon.png">
+  <meta name="google-site-verification" content="Nqt1iid9TTqTm9QT-v0TNVcsGk1zuJPSvAE8eGRPeJQ" />
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="SATSET138">
+  <meta property="og:title" content="SATSET138 — Portal Informasi dan Akses">
+  <meta property="og:description" content="Portal SATSET138 dengan informasi layanan, panduan akses, dan navigasi praktis.">
+  <meta property="og:url" content="https://abusedetect.com/">
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #080b16;
+      --panel: #10172a;
+      --panel2: #0d1323;
+      --text: #f3f7ff;
+      --muted: #9ba8c3;
+      --cyan: #21f3ff;
+      --purple: #a855f7;
+      --pink: #ff3cac;
+      --line: rgba(112, 151, 210, .19);
+      --glow: 0 0 28px rgba(33,243,255,.16), 0 0 60px rgba(168,85,247,.10);
+      --max: 1160px;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; scroll-padding-top: 90px; }
+    body {
+      margin: 0; background:
+        radial-gradient(ellipse at 12% 8%, rgba(33,243,255,.10), transparent 28%),
+        radial-gradient(ellipse at 88% 22%, rgba(168,85,247,.13), transparent 30%),
+        linear-gradient(180deg,#080b16 0%,#0a1020 55%,#080b16 100%);
+      color: var(--text); font-family: Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif;
+      line-height: 1.7; overflow-x: hidden;
+    }
+    a { color: inherit; text-decoration: none; }
+    button { font: inherit; }
+    .container { width: min(var(--max), calc(100% - 40px)); margin-inline: auto; }
+    .topline { height: 3px; background: linear-gradient(90deg,var(--cyan),var(--purple),var(--pink)); }
+    header {
+      position: sticky; top: 0; z-index: 50; backdrop-filter: blur(18px);
+      background: rgba(8,11,22,.82); border-bottom: 1px solid var(--line);
+    }
+    .nav { min-height: 76px; display:flex; align-items:center; justify-content:space-between; gap:24px; }
+    .brand { display:flex; align-items:center; gap:11px; font-size:1.23rem; font-weight:950; letter-spacing:.07em; white-space:nowrap; }
+    .brand-mark {
+      width:38px; height:38px; display:grid; place-items:center; border-radius:12px;
+      color:#061018; font-weight:1000; background:linear-gradient(135deg,var(--cyan),#7c5cff 62%,var(--pink));
+      box-shadow:0 0 22px rgba(33,243,255,.35); transform:skew(-7deg);
+    }
+    .brand span:last-child { background:linear-gradient(90deg,#fff,var(--cyan)); color:transparent; background-clip:text; }
+    nav { display:flex; align-items:center; gap:25px; color:#c4cde0; font-size:.91rem; }
+    nav a:hover { color:var(--cyan); }
+    .nav-actions { display:flex; gap:10px; align-items:center; }
+    .btn {
+      display:inline-flex; justify-content:center; align-items:center; gap:9px; padding:12px 20px;
+      border-radius:11px; font-weight:800; font-size:.92rem; border:1px solid transparent;
+      transition:transform .2s, box-shadow .2s, background .2s; cursor:pointer;
+    }
+    .btn:hover { transform:translateY(-2px); }
+    .btn-primary { color:#061018; background:linear-gradient(100deg,var(--cyan),#74f7d5); box-shadow:0 0 24px rgba(33,243,255,.23); }
+    .btn-primary:hover { box-shadow:0 0 32px rgba(33,243,255,.42); }
+    .btn-outline { border-color:rgba(33,243,255,.45); color:var(--cyan); background:rgba(33,243,255,.05); }
+    .menu-toggle { display:none; border:1px solid var(--line); color:white; background:var(--panel); border-radius:9px; padding:9px 12px; }
+    .hero { padding:86px 0 70px; position:relative; }
+    .hero-grid { display:grid; grid-template-columns:1.08fr .92fr; align-items:center; gap:55px; }
+    .eyebrow { display:inline-flex; align-items:center; gap:9px; padding:7px 12px; border-radius:99px; color:var(--cyan); border:1px solid rgba(33,243,255,.27); background:rgba(33,243,255,.06); font-size:.77rem; font-weight:850; letter-spacing:.12em; text-transform:uppercase; }
+    .pulse { width:7px; height:7px; border-radius:50%; background:var(--cyan); box-shadow:0 0 12px var(--cyan); }
+    h1 { font-size:clamp(2.8rem,6vw,5.4rem); line-height:1.02; letter-spacing:-.055em; margin:22px 0; max-width:760px; }
+    .gradient-text { background:linear-gradient(95deg,#fff 5%,var(--cyan) 48%,#c084fc 85%); color:transparent; background-clip:text; }
+    .hero-copy { color:var(--muted); font-size:1.08rem; max-width:610px; margin-bottom:28px; }
+    .hero-buttons { display:flex; flex-wrap:wrap; gap:12px; }
+    .hero-note { color:#7f8ba7; font-size:.78rem; margin-top:18px; }
+    .visual { min-height:430px; position:relative; display:grid; place-items:center; }
+    .orbit { position:absolute; width:min(100%,430px); aspect-ratio:1; border:1px solid rgba(33,243,255,.25); border-radius:50%; box-shadow:inset 0 0 50px rgba(33,243,255,.04),0 0 50px rgba(168,85,247,.08); }
+    .orbit:before,.orbit:after { content:""; position:absolute; inset:9%; border:1px dashed rgba(168,85,247,.4); border-radius:50%; transform:rotate(35deg) scaleX(.65); }
+    .orbit:after { inset:18%; transform:rotate(-35deg) scaleX(.8); border-color:rgba(33,243,255,.35); }
+    .core-card {
+      width:min(82%,350px); aspect-ratio:.86; position:relative; z-index:2; border-radius:25px;
+      border:1px solid rgba(120,220,255,.38); background:linear-gradient(145deg,rgba(22,35,62,.96),rgba(12,15,34,.94));
+      box-shadow:var(--glow), inset 0 1px rgba(255,255,255,.08); padding:27px; overflow:hidden;
+      display:flex; flex-direction:column; justify-content:space-between;
+    }
+    .core-card:before { content:""; position:absolute; width:220px; height:220px; border-radius:50%; background:var(--purple); filter:blur(90px); opacity:.23; right:-70px; top:-50px; }
+    .core-top,.core-bottom,.core-logo { position:relative; z-index:1; }
+    .core-top { display:flex; justify-content:space-between; color:#a8b6d0; font-size:.72rem; letter-spacing:.12em; }
+    .core-logo { text-align:center; font-size:2.3rem; line-height:1.1; font-weight:1000; letter-spacing:.04em; text-shadow:0 0 22px rgba(33,243,255,.4); }
+    .core-logo small { display:block; color:var(--cyan); font-size:.62rem; letter-spacing:.34em; margin-top:12px; }
+    .energy-bars { display:flex; gap:7px; justify-content:center; margin-top:25px; }
+    .energy-bars i { width:24px; height:4px; border-radius:5px; background:linear-gradient(90deg,var(--cyan),var(--purple)); box-shadow:0 0 12px rgba(33,243,255,.55); }
+    .core-bottom { display:flex; justify-content:space-between; color:#aebbd3; font-size:.72rem; border-top:1px solid var(--line); padding-top:15px; }
+    .float-tag { position:absolute; z-index:3; padding:10px 14px; border-radius:10px; background:#101a30; border:1px solid rgba(33,243,255,.28); color:var(--cyan); font-size:.78rem; font-weight:800; box-shadow:var(--glow); }
+    .tag-one { top:12%; left:0; } .tag-two { bottom:13%; right:-2%; color:#d8a7ff; border-color:rgba(168,85,247,.4); }
+    .stats { display:grid; grid-template-columns:repeat(3,1fr); gap:14px; margin-top:30px; }
+    .stat { border:1px solid var(--line); background:rgba(16,23,42,.65); border-radius:13px; padding:15px; }
+    .stat strong { display:block; color:var(--cyan); font-size:1.05rem; } .stat span { color:var(--muted); font-size:.75rem; }
+    section { padding:76px 0; }
+    .section-head { max-width:720px; margin-bottom:32px; }
+    .kicker { color:var(--cyan); text-transform:uppercase; letter-spacing:.17em; font-size:.72rem; font-weight:900; }
+    h2 { font-size:clamp(1.8rem,3.5vw,2.8rem); line-height:1.15; letter-spacing:-.035em; margin:10px 0 13px; }
+    .section-head p,.muted { color:var(--muted); }
+    .cards { display:grid; grid-template-columns:repeat(3,1fr); gap:17px; }
+    .card { background:linear-gradient(145deg,rgba(19,29,52,.92),rgba(12,17,32,.96)); border:1px solid var(--line); border-radius:17px; padding:23px; box-shadow:0 12px 35px rgba(0,0,0,.12); }
+    .card:hover { border-color:rgba(33,243,255,.42); box-shadow:var(--glow); transform:translateY(-3px); transition:.2s; }
+    .card-icon { width:48px; height:48px; display:grid; place-items:center; border-radius:14px; color:var(--cyan); font-size:1.35rem; background:rgba(33,243,255,.09); border:1px solid rgba(33,243,255,.18); margin-bottom:17px; }
+    h3 { margin:0 0 8px; font-size:1.08rem; } .card p { color:var(--muted); font-size:.91rem; margin:0; }
+    .split { display:grid; grid-template-columns:.9fr 1.1fr; gap:42px; align-items:center; }
+    .feature-panel { border-radius:20px; padding:30px; border:1px solid rgba(168,85,247,.28); background:radial-gradient(circle at 90% 5%,rgba(168,85,247,.18),transparent 40%),linear-gradient(145deg,#121b32,#0c1222); }
+    .feature-list { display:grid; gap:17px; margin-top:25px; }
+    .feature-row { display:flex; gap:14px; align-items:flex-start; }
+    .check { flex:0 0 25px; height:25px; display:grid; place-items:center; border-radius:50%; color:#061018; background:var(--cyan); font-size:.8rem; font-weight:900; }
+    .feature-row p { margin:3px 0 0; color:var(--muted); font-size:.88rem; }
+    .steps { counter-reset:step; display:grid; grid-template-columns:repeat(3,1fr); gap:16px; }
+    .step { counter-increment:step; padding:23px; border-radius:16px; border:1px solid var(--line); background:var(--panel2); }
+    .step:before { content:"0" counter(step); display:block; color:var(--purple); font-size:1.6rem; font-weight:950; margin-bottom:13px; }
+    .step p { margin:0; color:var(--muted); font-size:.9rem; }
+    .notice { border:1px solid rgba(255,60,172,.28); border-left:3px solid var(--pink); background:rgba(255,60,172,.055); padding:17px 20px; border-radius:10px; color:#c7cce0; font-size:.87rem; margin-top:22px; }
+    .faq { max-width:850px; display:grid; gap:11px; }
+    details { border:1px solid var(--line); border-radius:13px; background:rgba(16,23,42,.72); padding:17px 19px; }
+    summary { cursor:pointer; font-weight:800; list-style:none; display:flex; justify-content:space-between; gap:15px; }
+    summary::-webkit-details-marker { display:none; } summary:after { content:"+"; color:var(--cyan); font-size:1.2rem; }
+    details[open] summary:after { content:"−"; }
+    details p { color:var(--muted); margin:12px 0 0; font-size:.91rem; }
+    .cta-band { padding:34px; border:1px solid rgba(33,243,255,.28); border-radius:20px; background:radial-gradient(ellipse at 85% 20%,rgba(168,85,247,.2),transparent 45%),linear-gradient(100deg,#101c31,#111329); display:flex; align-items:center; justify-content:space-between; gap:25px; }
+    .cta-band p { color:var(--muted); margin:5px 0 0; }
+    footer { border-top:1px solid var(--line); padding:35px 0 90px; color:var(--muted); font-size:.84rem; }
+    .footer-inner { display:flex; justify-content:space-between; gap:25px; align-items:center; }
+    .footer-links { display:flex; flex-wrap:wrap; gap:18px; }
+    .footer-links a:hover { color:var(--cyan); }
+    .mobile-cta { display:none; }
+    @media (max-width:900px) {
+      nav { gap:14px; font-size:.82rem; } .hero-grid { gap:25px; } .visual { min-height:370px; }
+      .cards { grid-template-columns:repeat(2,1fr); } .split { gap:25px; }
+    }
+    @media (max-width:700px) {
+      .container { width:min(100% - 30px,var(--max)); }
+      .nav { min-height:66px; } .menu-toggle { display:block; }
+      nav { display:none; position:absolute; top:66px; left:0; right:0; padding:15px 20px 20px; background:rgba(8,11,22,.98); border-bottom:1px solid var(--line); flex-direction:column; align-items:stretch; }
+      nav.open { display:flex; } nav a { padding:9px 4px; }
+      .nav-actions .btn { display:none; }
+      .hero { padding:58px 0 45px; } .hero-grid { grid-template-columns:1fr; }
+      h1 { font-size:clamp(2.7rem,13vw,4.2rem); } .hero-copy { font-size:1rem; }
+      .visual { min-height:340px; margin-top:8px; } .core-card { width:min(76%,320px); }
+      .tag-one { left:0; top:9%; } .tag-two { right:0; bottom:8%; }
+      section { padding:58px 0; } .cards,.steps { grid-template-columns:1fr; }
+      .split { grid-template-columns:1fr; } .stats { gap:8px; } .stat { padding:12px 9px; }
+      .stat strong { font-size:.9rem; } .stat span { font-size:.68rem; }
+      .cta-band { align-items:flex-start; flex-direction:column; padding:25px; }
+      .footer-inner { align-items:flex-start; flex-direction:column; }
+      .mobile-cta { display:grid; grid-template-columns:1fr 1fr; gap:9px; position:fixed; z-index:60; bottom:0; left:0; right:0; padding:10px 14px calc(10px + env(safe-area-inset-bottom)); background:rgba(7,10,20,.94); backdrop-filter:blur(15px); border-top:1px solid var(--line); }
+      .mobile-cta .btn { padding:11px 8px; font-size:.82rem; }
+      footer { padding-bottom:105px; }
+    }
+    @media (prefers-reduced-motion: reduce) { html { scroll-behavior:auto; } *,*:before,*:after { transition:none !important; } }
+  </style>
+  <script type="application/ld+json">
+  {
+    "@context":"https://schema.org",
+    "@graph":[
+      {"@type":"WebSite","@id":"https://abusedetect.com/#website","url":"https://abusedetect.com/","name":"SATSET138","inLanguage":"id-ID"},
+      {"@type":"Organization","@id":"https://abusedetect.com/#organization","name":"SATSET138","url":"https://abusedetect.com/"},
+      {"@type":"WebPage","@id":"https://abusedetect.com/#webpage","url":"https://abusedetect.com/","name":"SATSET138 — Portal Informasi dan Akses","isPartOf":{"@id":"https://abusedetect.com/#website"},"about":{"@id":"https://abusedetect.com/#organization"},"inLanguage":"id-ID"}
+    ]
+  }
+  </script>
+</head>
+<body>
+  <div class="topline"></div>
+  <header>
+    <div class="container nav">
+      <a class="brand" href="#beranda" aria-label="SATSET138 Beranda"><span class="brand-mark">S</span><span>SATSET138</span></a>
+      <nav id="mainNav" aria-label="Navigasi utama">
+        <a href="#beranda">Beranda</a><a href="#fitur">Fitur</a><a href="#panduan">Panduan</a><a href="#keamanan">Keamanan</a><a href="#faq">FAQ</a>
+      </nav>
+      <div class="nav-actions"><a class="btn btn-primary" href="#akses">Akses Portal <span>↗</span></a><button class="menu-toggle" id="menuToggle" aria-label="Buka menu" aria-expanded="false">☰</button></div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="beranda">
+      <div class="container hero-grid">
+        <div>
+          <div class="eyebrow"><i class="pulse"></i> PORTAL INFORMASI SATSET138</div>
+          <h1>Masuk ke Dunia <span class="gradient-text">SATSET138</span></h1>
+          <p class="hero-copy">SATSET138 menghadirkan halaman informasi yang memudahkan pengunjung mengenali layanan, menemukan panduan akses, dan menjelajahi informasi penting melalui desktop maupun perangkat mobile.</p>
+          <div class="hero-buttons">
+            <a class="btn btn-primary" href="portal">Jelajahi Portal <span>→</span></a>
+            <a class="btn btn-outline" href="#fitur">Lihat Fitur</a>
+          </div>
+          <p class="hero-note">Informasi layanan · Panduan akses · Navigasi praktis</p>
+          <div class="stats">
+            <div class="stat"><strong>TAMPILAN MODERN</strong><span>Visual gaming modern</span></div>
+            <div class="stat"><strong>TERPADU</strong><span>Semua info terpusat</span></div>
+            <div class="stat"><strong>MOBILE</strong><span>Adaptif di layar kecil</span></div>
+          </div>
+        </div>
+        <div class="visual" aria-label="Identitas SATSET138">
+          <div class="orbit"></div><span class="float-tag tag-one">✦ PLAY SMART</span><span class="float-tag tag-two">DIGITAL EXPERIENCE</span>
+          <div class="core-card">
+            <div class="core-top"><span>PORTAL INTERFACE</span><span>● ONLINE</span></div>
+            <div class="core-logo">SATSET<span class="gradient-text">138</span><small>GAME • PLAY • EXPLORE</small><div class="energy-bars"><i></i><i></i><i></i><i></i><i></i></div></div>
+            <div class="core-bottom"><span>SATSET138 PORTAL</span><span>EST. 2026</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="fitur">
+      <div class="container">
+        <div class="section-head"><span class="kicker">Informasi SATSET138</span><h2>Kenali Fitur dan Informasi SATSET138</h2><p>Informasi disusun secara terarah agar pengunjung dapat mengenali bagian penting dan menemukan keterangan yang dibutuhkan dengan mudah.</p></div>
+        <div class="cards">
+          <article class="card"><div class="card-icon">⌘</div><h3>Navigasi Praktis</h3><p>Menu utama mengarah langsung ke bagian halaman yang relevan, sehingga informasi lebih mudah ditemukan.</p></article>
+          <article class="card"><div class="card-icon">◈</div><h3>Tampilan Modern</h3><p>Tampilan dirancang dengan susunan elemen yang jelas agar informasi mudah dibaca dan dinavigasi.</p></article>
+          <article class="card"><div class="card-icon">▣</div><h3>Responsif Mobile</h3><p>Layout menyesuaikan ukuran layar ponsel, tablet, dan desktop dengan tombol yang tetap mudah dijangkau.</p></article>
+          <article class="card"><div class="card-icon">⚡</div><h3>Ringan dan Terarah</h3><p>CSS dan JavaScript sederhana tanpa framework eksternal agar struktur lebih mudah dikelola.</p></article>
+          <article class="card"><div class="card-icon">◎</div><h3>Informasi Terstruktur</h3><p>Bagian fitur, panduan, keamanan, dan FAQ disusun dalam hierarki yang jelas.</p></article>
+          <article class="card"><div class="card-icon">✧</div><h3>Informasi Terpadu</h3><p>Susunan informasi dan navigasi dibuat konsisten di seluruh bagian halaman.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="keamanan">
+      <div class="container split">
+        <div>
+          <span class="kicker">Stay Aware Online</span><h2>Utamakan Kebiasaan Akses yang Aman</h2>
+          <p class="muted">Saat mengunjungi layanan online, periksa alamat situs dan pastikan koneksi menggunakan HTTPS. Jangan membagikan kata sandi, kode OTP, atau informasi pribadi kepada pihak yang tidak dikenal.</p>
+          <div class="feature-list">
+            <div class="feature-row"><span class="check">✓</span><div><h3>Periksa alamat domain</h3><p>Pastikan ejaan domain sesuai dengan alamat yang memang ingin Anda kunjungi.</p></div></div>
+            <div class="feature-row"><span class="check">✓</span><div><h3>Jaga informasi akun</h3><p>Gunakan kata sandi yang kuat dan jangan pernah memberikan kode verifikasi kepada orang lain.</p></div></div>
+            <div class="feature-row"><span class="check">✓</span><div><h3>Kenali batas penggunaan</h3><p>Atur waktu dan pengeluaran. Aktivitas permainan harus tetap menjadi hiburan, bukan sumber penghasilan.</p></div></div>
+          </div>
+        </div>
+        <div class="feature-panel">
+          <div class="eyebrow">SECURITY CHECKLIST</div>
+          <h3 style="font-size:1.45rem;margin-top:17px">Cek sebelum melanjutkan</h3>
+          <p class="muted">Luangkan waktu sejenak untuk memastikan sesi online Anda tetap terkendali.</p>
+          <div class="feature-list">
+            <div class="feature-row"><span class="check">1</span><div><strong>HTTPS aktif</strong><p>Periksa ikon koneksi aman di bilah alamat browser.</p></div></div>
+            <div class="feature-row"><span class="check">2</span><div><strong>Domain benar</strong><p>Waspadai alamat tiruan atau tautan dari sumber tidak dikenal.</p></div></div>
+            <div class="feature-row"><span class="check">3</span><div><strong>Perangkat pribadi</strong><p>Hindari menyimpan kredensial pada perangkat publik atau bersama.</p></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="panduan">
+      <div class="container">
+        <div class="section-head"><span class="kicker">Quick Guide</span><h2>Panduan Menggunakan Portal</h2><p>Ikuti langkah umum berikut sebelum membuka layanan atau tautan eksternal.</p></div>
+        <div class="steps">
+          <article class="step"><h3>Buka alamat portal</h3><p>Ketik alamat domain secara langsung pada browser dan periksa kembali ejaannya.</p></article>
+          <article class="step"><h3>Kenali informasi halaman</h3><p>Baca keterangan yang tersedia dan pastikan Anda memahami layanan yang akan dibuka.</p></article>
+          <article class="step"><h3>Lanjutkan dengan bijak</h3><p>Gunakan tautan yang sudah Anda verifikasi dan jangan lanjut jika menemukan hal yang mencurigakan.</p></article>
+        </div>
+        <div class="notice"><strong>Pengingat:</strong> Pastikan selalu menggunakan link atau domain resmi.</div>
+      </div>
+    </section>
+
+    <section id="akses">
+      <div class="container">
+        <div class="cta-band">
+          <div><span class="kicker">SATSET138 Portal</span><h2 style="margin-bottom:4px">Temukan Informasi yang Anda Cari</h2><p>Gunakan navigasi halaman untuk menjelajahi informasi SATSET138.</p></div>
+          <a class="btn btn-primary" href="#beranda">Kembali ke Atas ↑</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq">
+      <div class="container">
+        <div class="section-head"><span class="kicker">Help Center</span><h2>Pertanyaan Umum</h2><p>Informasi singkat seputar halaman SATSET138.</p></div>
+        <div class="faq">
+          <details><summary>Apa itu SATSET138?</summary><p>SATSET138 adalah nama brand yang ditampilkan pada halaman portal ini. Informasi layanan lebih lanjut perlu merujuk pada kanal resmi yang telah diverifikasi.</p></details>
+          <details><summary>Apakah halaman ini bisa dibuka melalui ponsel?</summary><p>Bisa. Tata letak halaman menggunakan desain responsif sehingga menyesuaikan ukuran layar desktop, tablet, maupun ponsel.</p></details>
+          <details><summary>Mengapa alamat HTTPS perlu diperiksa?</summary><p>HTTPS membantu mengenkripsi koneksi antara browser dan situs. Namun, HTTPS saja tidak menjamin bahwa sebuah situs tepercaya, jadi alamat dan identitas situs tetap perlu diperiksa.</p></details>
+          <details><summary>Bagaimana cara menghubungi pengelola?</summary><p>Tambahkan alamat email atau kanal bantuan resmi milik pengelola pada bagian footer sebelum website dipublikasikan.</p></details>
+          <details><summary>Apakah aktivitas permainan selalu menghasilkan keuntungan?</summary><p>Tidak. Permainan yang melibatkan uang memiliki risiko kehilangan dana dan tidak menjamin keuntungan. Tetapkan batas yang aman dan berhenti jika aktivitas mulai berdampak negatif.</p></details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <div><a class="brand" href="#beranda"><span class="brand-mark">S</span><span>SATSET138</span></a><p>© <span id="year">2026</span> SATSET138. All rights reserved.<br><span style="font-size:.75rem">Informasi resmi SATSET138 · <a href="https://abusedetect.com">abusedetect.com</a></span></p></div>
+      <div class="footer-links"><a href="#beranda">Beranda</a><a href="#fitur">Fitur</a><a href="#keamanan">Keamanan</a><a href="#panduan">Panduan</a><a href="#faq">FAQ</a></div>
+    </div>
+  </footer>
+
+  <div class="mobile-cta"><a class="btn btn-outline" href="#fitur">Jelajahi Fitur</a><a class="btn btn-primary" href="portal">Akses Portal</a></div>
+  <script>
+    const toggle = document.getElementById('menuToggle');
+    const nav = document.getElementById('mainNav');
+    toggle.addEventListener('click', () => {
+      const opened = nav.classList.toggle('open');
+      toggle.setAttribute('aria-expanded', String(opened));
+      toggle.textContent = opened ? '✕' : '☰';
+    });
+    nav.querySelectorAll('a').forEach(link => link.addEventListener('click', () => {
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded', 'false');
+      toggle.textContent = '☰';
+    }));
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
